@@ -27,11 +27,13 @@ Used Ansible from a central control node to configure multiple Ubuntu and CentOS
 
 **Technologies:** AWS EC2, Ansible, Linux, Ubuntu, CentOS, YAML, SSH
 
+### [Dockerized Todo Application](https://github.com/Stevo0o0/dockerized-todo-app)
+Containerized a full-stack React and Node.js application using Docker and Docker Compose, with MySQL persistence and Nginx reverse proxy.
+
+**Technologies:** AWS EC2, Docker, Docker Compose, MySQL, Nginx, Node.js
+
 ### [Cloud Engineering Portfolio](https://github.com/Stevo0o0/cloud-engineering-portfolio)
 A collection of cloud and infrastructure projects, implementation notes, and supporting documentation.
-
-### [Nexus Repository Manager on DigitalOcean](https://github.com/Stevo0o0/Nexus-demo-on-DigitalOcean)
-Deployed Nexus Repository Manager on an Ubuntu Droplet and practised managing repository users and roles and publishing artifacts with Maven and Gradle.
 
 **Technologies:** DigitalOcean, Linux, Nexus Repository Manager, Maven, Gradle
 
